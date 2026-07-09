@@ -1,0 +1,15 @@
+# Default training config for the gaussian-splatting baseline.
+# Values mirror the upstream defaults in arguments/__init__.py unless noted.
+
+iterations: 30000
+save_iterations: [7000, 30000]
+sh_degree: 3
+resolution: -1          # -1 = use source image resolution as-is
+white_background: false
+data_device: cpu        # keep full-res image cache off the GPU; scenes have 150-300 images
+eval: false              # DO NOT set true: test poses are novel views, not a holdout of train images
+disable_viewer: true
+quiet: true
+
+# quick smoke-test override (pass --iterations 7000 --save_iterations 7000 on the CLI instead
+# of editing this file, so the default here stays the "real run" config)

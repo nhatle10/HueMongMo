@@ -1,0 +1,8 @@
+# Local scoring config, mirroring the competition formula:
+#   Score = 0.4*(1-LPIPS) + 0.3*SSIM + 0.3*clamp(PSNR/psnr_max, 0, 1)
+# Neither the LPIPS backbone nor psnr_max is specified exactly in the brief.
+# These are working defaults for self-comparison across our own runs;
+# update them if the organizers publish exact values via the support channel.
+
+lpips_net: vgg
+psnr_max: 40.0

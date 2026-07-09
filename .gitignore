@@ -1,0 +1,13 @@
+data/
+outputs/
+*.ply
+*.pth
+*.pt
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.vscode/
+.DS_Store
+*.zip
